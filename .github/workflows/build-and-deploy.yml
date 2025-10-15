@@ -4,22 +4,34 @@ on:
     branches:
       main
   workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
 jobs:
   Build-and-Deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
       - name: Install NodeJS
         uses: actions/setup-node@v4
         with:
-          node-version: "22.x"
+          node-version: '22.x'
       - name: Install Dependencies
         run: npm ci
       - name: Build the Site
         run: npm run build
-      - name: Deploy to Github Pages
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Upload Site as 
+        uses: actions/upload-pages-artifact@v3
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./_site
+          path: './_site'
+      - name: Deploy to Github Pages
+        uses: actions/deploy-pages@v4
+        id: deployment
