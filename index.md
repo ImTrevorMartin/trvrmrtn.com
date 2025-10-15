@@ -6,7 +6,7 @@ layout: base.njk
 
 <div class="container">
   <h3>
-    <a href="/blog/hello-world">
+    <a href="/blog/hello-world.md">
       Hello World!
     </a>
   </h3>
@@ -18,7 +18,7 @@ layout: base.njk
 
 <div class="container">
   <h3>
-    <a href="/projects/z80-arcade">
+    <a href="/projects/z80-arcade.md">
       Z80 Arcade Machine
     </a>
     <span style="font-size: smaller">(current)</span>
@@ -30,7 +30,7 @@ layout: base.njk
 
 <div class="container">
   <h3>
-    <a href="/projects/swim-club-website">
+    <a href="/projects/swim-club-website.md">
       RPI Swim Club Website
     </a>
     <span style="font-size: smaller">(current)</span>
@@ -42,7 +42,7 @@ layout: base.njk
 
 <div class="container">
   <h3>
-    <a href="/projects/high-school-4d">
+    <a href="/projects/high-school-4d.md">
       4D Graphics Projects
     </a>
   </h3>
