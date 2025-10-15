@@ -28,7 +28,7 @@ jobs:
         run: npm ci
       - name: Build the Site
         run: npm run build
-      - name: Upload Site as 
+      - name: Upload Site as Artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: './_site'
