@@ -1,0 +1,41 @@
+---
+title: Trevor Martin
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Trevor Martin</title>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="center-text">
+          <h1 style="font-size: xx-large">
+            {{ title }}
+          </h1>
+
+          <p style="margin-bottom: 0.5em">
+            <a href="/">Home</a> |
+            <a href="/blog">Blog</a> |
+            <a href="/projects">Projects</a> |
+            <a href="/about">About Me</a> |
+            <a href="">Resume</a>
+          </p>
+        </div>
+
+        <hr />
+
+        <div style="padding: 10px">
+          {{ content | safe }}
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
